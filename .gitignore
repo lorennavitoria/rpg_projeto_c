@@ -1,13 +1,26 @@
-# Compiled files
-*.exe
-*.o
-*.obj
-*.dll
-*.pdb
-*.lib
-
-# VSCode config
-.vscode/
-
-# Pasta do Visual Studio
+# Ignorar pasta do Visual Studio
 .vs/
+
+# Ignorar pastas de build
+x64/
+Debug/
+Release/
+out/
+build/
+
+# Arquivos temporários e de compilação
+*.obj
+*.tlog
+*.exe
+*.ilk
+*.idb
+*.pdb
+*.log
+
+# Arquivos de usuário do Visual Studio
+*.user
+*.VC.db
+*.VC.VC.opendb
+
+# Arquivos do VS Code
+.vscode/
