@@ -1,0 +1,13 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+*.pdb
+*.lib
+
+# VSCode config
+.vscode/
+
+# Pasta do Visual Studio
+.vs/
